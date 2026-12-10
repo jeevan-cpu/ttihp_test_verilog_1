@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+just run it 
 
 ## How to test
 
-Explain how to use your project
+its a 4bit adder , go figure
 
 ## External hardware
 
